@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gizlilik Politikası / Privacy Policy · Ekstrem</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="site">
+    <img src="icon.png" alt="">
+    <a href="index.html">Ekstrem</a>
+    <nav class="lang"><a href="#en">English</a></nav>
+  </header>
+
+  <h1>Gizlilik Politikası</h1>
+  <p class="muted">Son güncelleme: 25.12.2026</p>
+  <p>Ekstrem ("uygulama") kişisel finans verilerini cihazında saklar. İstersen isteğe bağlı bir hesapla şifreli bir yedeği buluta da koyabilirsin.</p>
+  <ul>
+    <li><strong>Toplanan veri:</strong> Kart, harcama, bütçe ve ayar bilgilerin cihazındaki uygulama veritabanında durur. Veritabanı, anahtarı cihazın güvenli kasasında (Android Keystore / iOS Keychain) duran bir şifreyle şifrelenir. Hesap açmazsan geliştiriciye ya da üçüncü bir sunucuya hiçbir kişisel veri gönderilmez.</li>
+    <li><strong>Hesap (isteğe bağlı):</strong> Giriş yaparsan e-posta adresin (ya da Google hesabının adı ve e-postası) ve sana özel bir kullanıcı kimliği Google Firebase Authentication'da tutulur. Hesap yalnızca bulut yedeği için kullanılır.</li>
+    <li><strong>Bulut yedeği (isteğe bağlı):</strong> Bulut yedeğini açarsan veritabanının bir kopyası, senin belirlediğin yedek şifresiyle <strong>cihazında şifrelenip</strong> Google Cloud Firestore'a (Avrupa bölgesi) yüklenir. Yedek şifresi buluta gönderilmez; bu nedenle geliştirici dahil hiç kimse yedeğin içeriğini okuyamaz. Yedekle birlikte yalnızca yedeğin zamanı, boyutu ve cihaz türü (ör. "android") saklanır.</li>
+    <li><strong>İnternet:</strong> Uygulama haftada bir TCMB'nin herkese açık "Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları" sayfasını, günde en fazla bir kez de TCMB'nin döviz kurlarını ve gold-api.com'un altın fiyatını indirir. Ödenmiş bir kredi taksitinin döviz ve altın karşılığını göstermek için, ödeme gününün kurunu TCMB arşivinden ve altın fiyatını jsdelivr.net'ten bir kez ister; bu istekte yalnızca o günün tarihi vardır, tutar yoktur. Bu isteklerin hiçbirinde kartların, borçların ya da kimliğinle ilgili bilgi yoktur (her internet bağlantısında olduğu gibi IP adresin karşı sunucuya görünür). Hesap açtıysan giriş ve yedekleme için Google Firebase'e bağlanır.</li>
+    <li><strong>Ekstre dosyaları:</strong> Seçtiğin PDF ekstre yalnızca cihazında okunur. Dosya da parolası da saklanmaz ya da gönderilmez; kart bilgilerinden kesim ve son ödeme günü, limit, son dört hane ve onayladığın harcamalar uygulama veritabanına yazılır.</li>
+    <li><strong>Kamera ve fotoğraflar:</strong> Fiş fotoğrafları yalnızca, sen istediğinde tutar ve işyerini okumak için cihaz üzerinde işlenir (Google ML Kit, cihaz üzerinde metin tanıma). Fotoğraflar uygulama tarafından saklanmaz ya da gönderilmez.</li>
+    <li><strong>Biyometri:</strong> Uygulama kilidi işletim sisteminin kimlik doğrulamasını kullanır; parmak izi ya da yüz verisine uygulama erişmez.</li>
+    <li><strong>Dosya yedekleri:</strong> Elle alınan yedek dosyası da senin belirlediğin parolayla şifrelenir. Yedek ve CSV dosyaları yalnızca sen paylaştığında, senin seçtiğin yere gider.</li>
+    <li><strong>Silme:</strong> Ayarlar → Hesap ve bulut yedek → "Hesabı sil" ile hesabın ve buluttaki yedeğin kalıcı olarak silinir. Uygulamayı kaldırdığında cihazdaki tüm veriler silinir. Ayrıntılar: <a href="delete-account.html">Hesap silme</a>.</li>
+    <li><strong>İletişim:</strong> <a href="mailto:krksugur@gmail.com">krksugur@gmail.com</a></li>
+  </ul>
+
+  <hr id="en">
+
+  <h1>Privacy Policy</h1>
+  <p class="muted">Last updated: 25.12.2026</p>
+  <p>Netly (Turkish name: Ekstrem, "the app") keeps personal finance data on your device. With an optional account you can also keep an encrypted backup in the cloud.</p>
+  <ul>
+    <li><strong>Data collected:</strong> Cards, expenses, budget items and settings are stored in the app database on your device, encrypted with a key kept in the device's secure store (Android Keystore / iOS Keychain). Without an account, no personal data is sent to the developer or any third-party server.</li>
+    <li><strong>Account (optional):</strong> If you sign in, your e-mail address (or your Google account's name and e-mail) and a user ID are kept in Google Firebase Authentication. The account is used only for the cloud backup.</li>
+    <li><strong>Cloud backup (optional):</strong> If you turn it on, a copy of the database is <strong>encrypted on your device</strong> with a backup password you choose and uploaded to Google Cloud Firestore (Europe region). The password never leaves the device, so nobody, the developer included, can read the backup. Only the backup time, size and device type (e.g. "android") are stored with it.</li>
+    <li><strong>Internet:</strong> The app downloads TCMB's public "maximum credit card interest rates" page once a week, and at most once a day TCMB's exchange rates and the gold price from gold-api.com. To show what a paid loan installment was worth in foreign currency and gold, it asks once for the rates of the payment day from TCMB's archive and for the gold price from jsdelivr.net; that request holds only the date, never an amount. The requests carry nothing about your cards, debts or identity (as with any connection, the server sees your IP address). With an account, it connects to Google Firebase to sign in and back up.</li>
+    <li><strong>Statement files:</strong> The PDF statement you pick is read on your device only. Neither the file nor its password is stored or sent; of the card, its cutoff and due days, limit, last four digits and the purchases you confirm go into the app database.</li>
+    <li><strong>Camera and photos:</strong> Receipt photos are processed on the device, only when you ask, to read the amount and merchant (Google ML Kit on-device text recognition). The app does not store or send the photos.</li>
+    <li><strong>Biometrics:</strong> The app lock uses the operating system's authentication; the app never accesses fingerprint or face data.</li>
+    <li><strong>File backups:</strong> Manual backup files are encrypted with a password you choose too. Backup and CSV files leave the device only when you share them, to the place you choose.</li>
+    <li><strong>Deletion:</strong> Settings → Account and cloud backup → "Delete account" deletes your account and cloud backup for good. Uninstalling the app deletes all data from the device. Details: <a href="delete-account.html#en">Delete your account</a>.</li>
+    <li><strong>Contact:</strong> <a href="mailto:krksugur@gmail.com">krksugur@gmail.com</a></li>
+  </ul>
+
+  <footer>
+    <a href="index.html">Ekstrem</a>
+    <a href="delete-account.html">Hesap silme / Delete account</a>
+  </footer>
+</main>
+</body>
+</html>
