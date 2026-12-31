@@ -1,12 +1,11 @@
 # Ekstrem / Netly — public site
 
-Tanıtım, gizlilik politikası ve hesap silme sayfaları. Bu depo herkese açıktır; uygulamanın kodu burada değildir.
+Tanıtım ve gizlilik politikası sayfaları. Bu depo herkese açıktır; uygulamanın kodu burada değildir.
 
 | Dosya | Adres (yayından sonra) |
 | --- | --- |
 | `index.html` | https://karakasugur.github.io/ekstrem/ |
 | `privacy.html` | https://karakasugur.github.io/ekstrem/privacy.html |
-| `delete-account.html` | https://karakasugur.github.io/ekstrem/delete-account.html |
 
 ## Yayınlama
 
@@ -18,7 +17,7 @@ Tanıtım, gizlilik politikası ve hesap silme sayfaları. Bu depo herkese açı
 ## Yayından sonra
 
 - Uygulamada `lib/core/constants/app_links.dart` içindeki `AppLinks.privacyPolicy`'yi `https://karakasugur.github.io/ekstrem/privacy.html` yap.
-- Play Console: **Gizlilik politikası** alanına `privacy.html`, **Data safety → Hesap silme** alanına `delete-account.html` adresini gir.
+- Play Console: **Gizlilik politikası** alanına `privacy.html`. Uygulamada hesap açılmadığı için hesap silme adresi gerekmez.
 - Gizlilik metni değişirse burayı ve uygulamadaki `docs/store/privacy_policy.md`'yi birlikte güncelle.
 
 ## Uç durumlar
